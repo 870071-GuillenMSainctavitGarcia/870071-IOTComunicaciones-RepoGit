@@ -1,5 +1,5 @@
 #include <ArduinoBLE.h>
-#include <Arduino_LSM9DS1.h> // Si tu placa es Rev2, cambia esta línea por: #include <Arduino_BMI270_BMM150.h>
+#include <Arduino_BMI270_BMM150.h> // Si tu placa es Rev2, cambia esta línea por: #include <Arduino_BMI270_BMM150.h>
 
 // === CONFIGURACIÓN DE LA GRABACIÓN ===
 const int FRECUENCIA_HZ = 50;           // 50 muestras por segundo
