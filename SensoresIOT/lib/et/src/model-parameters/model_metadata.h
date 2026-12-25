@@ -94,12 +94,12 @@
 #define EI_CLASSIFIER_PROJECT_ID                 1175814
 #define EI_CLASSIFIER_PROJECT_OWNER              "GuillenSainctavit-870071"
 #define EI_CLASSIFIER_PROJECT_NAME               "TrabajoSensoresIOT"
-#define EI_CLASSIFIER_PROJECT_DEPLOY_VERSION     2
+#define EI_CLASSIFIER_PROJECT_DEPLOY_VERSION     4
 // How many values the ML model expects, i.e. what the preprocessing (DSP) block outputs.
-#define EI_CLASSIFIER_NN_INPUT_FRAME_SIZE        78
+#define EI_CLASSIFIER_NN_INPUT_FRAME_SIZE        414
 // Sample frames per inference (window size * frequency). For images: width * height.
 // Note a sample is 1 value from EVERY channel.
-#define EI_CLASSIFIER_RAW_SAMPLE_COUNT           200
+#define EI_CLASSIFIER_RAW_SAMPLE_COUNT           180
 // Values in one sample frame, e.g. 3 for a 3-axis accelerometer. Aka the number of axes.
 #define EI_CLASSIFIER_RAW_SAMPLES_PER_FRAME      6
 // Total number of values to pass into the signal you hand to run_classifier().
@@ -142,13 +142,13 @@
 #define EI_CLASSIFIER_HAS_FFT_INFO               1
 #define EI_CLASSIFIER_LOAD_FFT_32                0
 #define EI_CLASSIFIER_LOAD_FFT_64                0
-#define EI_CLASSIFIER_LOAD_FFT_128               0
+#define EI_CLASSIFIER_LOAD_FFT_128               1
 #define EI_CLASSIFIER_LOAD_FFT_256               0
 #define EI_CLASSIFIER_LOAD_FFT_512               0
 #define EI_CLASSIFIER_LOAD_FFT_1024              0
 #define EI_CLASSIFIER_LOAD_FFT_2048              0
 #define EI_CLASSIFIER_LOAD_FFT_4096              0
-#define EI_CLASSIFIER_NON_STANDARD_FFT_SIZES     1
+#define EI_CLASSIFIER_NON_STANDARD_FFT_SIZES     0
 
 // The DSP block configuration is generated into model_variables.h.
 #define EI_DSP_PARAMS_GENERATED                  1
@@ -174,7 +174,7 @@
 // 1 when object tracking uses the SORT algorithm.
 #define EI_CLASSIFIER_OBJECT_TRACKING_SORT_ENABLED  0
 // Bytes of RAM the largest model needs to run (the tensor arena).
-#define EI_CLASSIFIER_TFLITE_LARGEST_ARENA_SIZE     3020
+#define EI_CLASSIFIER_TFLITE_LARGEST_ARENA_SIZE     3424
 // 1 when pixel values need scaling that differs from the default 0..1.
 #define EI_CLASSIFIER_LOAD_IMAGE_SCALING            0
 // Smallest integer type that can index every axis, to keep the DSP tables small.
@@ -230,7 +230,7 @@
 // Studio version that generated this library.
 #define EI_STUDIO_VERSION_MAJOR             1
 #define EI_STUDIO_VERSION_MINOR             98
-#define EI_STUDIO_VERSION_PATCH             25
+#define EI_STUDIO_VERSION_PATCH             26
 
 #if ((EI_CLASSIFIER_INFERENCING_ENGINE == EI_CLASSIFIER_TFLITE) ||      (EI_CLASSIFIER_INFERENCING_ENGINE == EI_CLASSIFIER_DRPAI)) &&      EI_CLASSIFIER_USE_FULL_TFLITE == 1
 
